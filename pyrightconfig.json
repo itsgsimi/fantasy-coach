@@ -1,0 +1,14 @@
+{
+  "typeCheckingMode": "all",
+  "pythonVersion": "3.12",
+  "exclude": ["tests", ".venv"],
+  "reportAny": "warning",
+  "reportUnknownMemberType": "warning",
+  "reportUnknownVariableType": "warning",
+  "reportUnknownParameterType": "warning",
+  "reportUnknownArgumentType": "warning",
+  "reportUnknownLambdaType": "warning",
+  "reportUnknownImportType": "warning",
+  "reportUnnecessaryComparison": "warning",
+  "reportMissingTypeStubs": "warning"
+}

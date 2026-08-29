@@ -1,0 +1,13 @@
+# Pre-commit hooks. This repo uses the pre-commit framework:
+#   install once per clone:  pre-commit install
+# The hook below runs the repo's own strict typecheck before every commit.
+repos:
+  - repo: local
+    hooks:
+      - id: typecheck
+        name: basedpyright (strictest settings, errors block commits)
+        entry: scripts/typecheck.sh
+        language: script
+        pass_filenames: false
+        always_run: true
+        require_serial: true

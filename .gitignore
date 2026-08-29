@@ -1,0 +1,9 @@
+# --- Secrets / tokens: NEVER commit these ---
+.env
+.tokencache/
+secrets.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
